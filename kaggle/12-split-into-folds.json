@@ -1,0 +1,19 @@
+{
+  "id": "hamzabm23/phase3-folds",
+  "title": "Phase3 Folds",
+  "code_file": "../notebooks/09_split_into_folds.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hamzabm23/phase2c-calibrate-pseudo-labels"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hamzabm23/phase2-gemma-run-shard0of2",
+  "title": "Phase2 Gemma Run Shard0of2",
+  "code_file": "../notebooks/02_read_reports_with_gemma.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4x2",
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hamzabm23/phase1-text-analysis",
+    "hamzabm23/phase2-gemma-extraction"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [
+    "google/gemma-2/transformers/gemma-2-9b-it/2"
+  ],
+  "params": {
+    "STAGE": "run",
+    "SHARD": "0/2"
+  }
+}

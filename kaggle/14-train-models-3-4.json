@@ -1,0 +1,47 @@
+{
+  "id": "hamzabm23/phase3-train-radlab-23",
+  "title": "Phase3 Train Radlab 23",
+  "code_file": "../notebooks/10_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4x2",
+  "dataset_sources": [
+    "shigechan/radimagenet-resnet50-official"
+  ],
+  "kernel_sources": [
+    "hamzabm23/phase3-cache-shard0of4",
+    "hamzabm23/phase3-cache-shard1of4",
+    "hamzabm23/phase3-cache-shard2of4",
+    "hamzabm23/phase3-cache-shard3of4",
+    "hamzabm23/phase3-folds",
+    "hamzabm23/phase2c-calibrate-pseudo-labels",
+    "hamzabm23/phase2v2-api-label-full"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [],
+  "params": {
+    "RUNS": [
+      {
+        "name": "radlab_f2",
+        "gpu": 0,
+        "backbone": "resnet50.a1_in1k",
+        "fold": 2,
+        "extra": "--k-train 12 --batch 4 --init-weights ResNet50.pt --labels blended_labels_calibrated.csv --labels-rankmap pseudo_labels_calibrated.csv"
+      },
+      {
+        "name": "radlab_f3",
+        "gpu": 1,
+        "backbone": "resnet50.a1_in1k",
+        "fold": 3,
+        "extra": "--k-train 12 --batch 4 --init-weights ResNet50.pt --labels blended_labels_calibrated.csv --labels-rankmap pseudo_labels_calibrated.csv"
+      }
+    ],
+    "TIME_BUDGET_MIN": 240
+  }
+}

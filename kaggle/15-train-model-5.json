@@ -1,0 +1,46 @@
+{
+  "id": "hamzabm23/phase3-train-radfolds34",
+  "title": "Phase3 Train Radfolds34",
+  "code_file": "../notebooks/10_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4x2",
+  "dataset_sources": [
+    "shigechan/radimagenet-resnet50-official"
+  ],
+  "kernel_sources": [
+    "hamzabm23/phase3-cache-shard0of4",
+    "hamzabm23/phase3-cache-shard1of4",
+    "hamzabm23/phase3-cache-shard2of4",
+    "hamzabm23/phase3-cache-shard3of4",
+    "hamzabm23/phase3-folds",
+    "hamzabm23/phase2c-calibrate-pseudo-labels"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [],
+  "params": {
+    "RUNS": [
+      {
+        "name": "rad_r50_f3",
+        "gpu": 0,
+        "backbone": "resnet50.a1_in1k",
+        "fold": 3,
+        "extra": "--k-train 12 --batch 4 --init-weights ResNet50.pt"
+      },
+      {
+        "name": "rad_r50_f4",
+        "gpu": 1,
+        "backbone": "resnet50.a1_in1k",
+        "fold": 4,
+        "extra": "--k-train 12 --batch 4 --init-weights ResNet50.pt"
+      }
+    ],
+    "TIME_BUDGET_MIN": 240
+  }
+}

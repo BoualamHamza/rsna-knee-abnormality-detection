@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 488" width="880" height="488" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Change in AUC per finding. Lateral meniscus tears gain most, from 0.792 to 0.867. Effusion, Baker's cyst and synovitis barely change.</title>
+<text x="0" y="22" fill="#1f2328" font-size="18" text-anchor="start" font-weight="600">What medical pretraining changed, finding by finding</text>
+<text x="0" y="46" fill="#59636e" font-size="14" text-anchor="start" font-weight="400">AUC against Gemma’s answers on all 4,349 unlabelled knees, each scored by a model that hadn’t trained on it.</text>
+<circle cx="6" cy="69" r="5.5" fill="#8a949e"/>
+<text x="19" y="74" fill="#59636e" font-size="14" text-anchor="start" font-weight="400">before: ResNet34, everyday photos</text>
+<circle cx="262" cy="69" r="5.5" fill="#257de0"/>
+<text x="275" y="74" fill="#59636e" font-size="14" text-anchor="start" font-weight="400">after: ResNet50, medical images</text>
+<text x="876" y="74" fill="#59636e" font-size="14" text-anchor="end" font-weight="400">change</text>
+<line x1="315.7" x2="315.7" y1="90" y2="458" stroke="#e3e8ed"/>
+<text x="315.7" y="478" fill="#59636e" font-size="13" text-anchor="middle" font-weight="400">0.80</text>
+<line x1="467.1" x2="467.1" y1="90" y2="458" stroke="#e3e8ed"/>
+<text x="467.1" y="478" fill="#59636e" font-size="13" text-anchor="middle" font-weight="400">0.84</text>
+<line x1="618.6" x2="618.6" y1="90" y2="458" stroke="#e3e8ed"/>
+<text x="618.6" y="478" fill="#59636e" font-size="13" text-anchor="middle" font-weight="400">0.88</text>
+<line x1="770.0" x2="770.0" y1="90" y2="458" stroke="#e3e8ed"/>
+<text x="770.0" y="478" fill="#59636e" font-size="13" text-anchor="middle" font-weight="400">0.92</text>
+<text x="222" y="116.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Lateral meniscus tear</text>
+<line x1="285.4" x2="569.4" y1="111.0" y2="111.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="285.4" cy="111.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="569.4" cy="111.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="116.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.075</text>
+<text x="222" y="146.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">MCL injury</text>
+<line x1="380.1" x2="576.9" y1="141.0" y2="141.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="380.1" cy="141.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="576.9" cy="141.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="146.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.052</text>
+<text x="222" y="176.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Osteoarthritis, outer side</text>
+<line x1="414.1" x2="539.1" y1="171.0" y2="171.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="414.1" cy="171.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="539.1" cy="171.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="176.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.033</text>
+<text x="222" y="206.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Osteoarthritis, kneecap</text>
+<line x1="429.3" x2="539.1" y1="201.0" y2="201.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="429.3" cy="201.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="539.1" cy="201.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="206.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.029</text>
+<text x="222" y="236.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Bone bruise</text>
+<line x1="486.1" x2="584.5" y1="231.0" y2="231.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="486.1" cy="231.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="584.5" cy="231.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="236.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.026</text>
+<text x="222" y="266.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Fracture</text>
+<line x1="478.5" x2="535.3" y1="261.0" y2="261.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="478.5" cy="261.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="535.3" cy="261.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="266.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.015</text>
+<text x="222" y="296.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Osteoarthritis, inner side</text>
+<line x1="573.1" x2="622.4" y1="291.0" y2="291.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="573.1" cy="291.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="622.4" cy="291.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="296.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.013</text>
+<text x="222" y="326.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Medial meniscus tear</text>
+<line x1="671.6" x2="720.8" y1="321.0" y2="321.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="671.6" cy="321.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="720.8" cy="321.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="326.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.013</text>
+<text x="222" y="356.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">ACL injury</text>
+<line x1="558.0" x2="595.9" y1="351.0" y2="351.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="558.0" cy="351.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="595.9" cy="351.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="356.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.010</text>
+<text x="222" y="386.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Joint effusion</text>
+<line x1="652.6" x2="667.8" y1="381.0" y2="381.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="652.6" cy="381.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="667.8" cy="381.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="386.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.004</text>
+<text x="222" y="416.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Baker’s cyst</text>
+<line x1="686.7" x2="698.1" y1="411.0" y2="411.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="686.7" cy="411.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="698.1" cy="411.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="416.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">+0.003</text>
+<text x="222" y="446.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">Synovitis</text>
+<line x1="554.2" x2="542.9" y1="441.0" y2="441.0" stroke="#257de0" stroke-width="2" stroke-opacity="0.45"/>
+<circle cx="554.2" cy="441.0" r="6" fill="#8a949e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="542.9" cy="441.0" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="876" y="446.0" fill="#1f2328" font-size="15" text-anchor="end" font-weight="400">−0.003</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 521" width="880" height="521" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Eleven experiments with ImageNet weights score between 0.839 and 0.869. Two runs starting from RadImageNet weights score 0.884 and 0.886.</title>
+<text x="0" y="22" fill="#f0f6fc" font-size="18" text-anchor="start" font-weight="600">What we tried, in order</text>
+<text x="0" y="46" fill="#9aa4af" font-size="14" text-anchor="start" font-weight="400">AUC on the same 891 knees, which no model trained on. Scored against Gemma’s answers.</text>
+<circle cx="6" cy="69" r="5.5" fill="#7f8994"/>
+<text x="19" y="74" fill="#9aa4af" font-size="14" text-anchor="start" font-weight="400">starts from everyday photos (ImageNet)</text>
+<circle cx="292" cy="69" r="5.5" fill="#4493f8"/>
+<text x="305" y="74" fill="#9aa4af" font-size="14" text-anchor="start" font-weight="400">starts from medical images (RadImageNet)</text>
+<line x1="394.5" x2="394.5" y1="90" y2="475" stroke="#242b33"/>
+<text x="394.5" y="495" fill="#9aa4af" font-size="13" text-anchor="middle" font-weight="400">0.84</text>
+<line x1="548.7" x2="548.7" y1="90" y2="475" stroke="#242b33"/>
+<text x="548.7" y="495" fill="#9aa4af" font-size="13" text-anchor="middle" font-weight="400">0.86</text>
+<line x1="702.9" x2="702.9" y1="90" y2="475" stroke="#242b33"/>
+<text x="702.9" y="495" fill="#9aa4af" font-size="13" text-anchor="middle" font-weight="400">0.88</text>
+<line x1="618.1" x2="618.1" y1="90" y2="475" stroke="#9aa4af" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="618.1" y="513" fill="#9aa4af" font-size="13" text-anchor="middle" font-weight="400">best after five days: 0.869</text>
+<text x="338" y="115.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">First model, a ResNet34</text>
+<circle cx="598.8" cy="110.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="115.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.867</text>
+<text x="338" y="144.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Train for longer</text>
+<circle cx="602.7" cy="139.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="144.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.867</text>
+<text x="338" y="173.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Look at 12 slices instead of 8</text>
+<circle cx="618.1" cy="168.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="173.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.869</text>
+<text x="338" y="202.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Labels as a plain yes or no</text>
+<circle cx="418.4" cy="197.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="202.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.843</text>
+<text x="338" y="231.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Separate attention for each finding</text>
+<circle cx="384.5" cy="226.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="231.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.839</text>
+<text x="338" y="260.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Same model again, to see how much is luck</text>
+<circle cx="612.7" cy="255.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="260.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.868</text>
+<text x="338" y="289.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Smaller network, ResNet18</text>
+<circle cx="571.9" cy="284.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="289.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.863</text>
+<text x="338" y="318.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Sharper images</text>
+<circle cx="548.7" cy="313.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="318.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.860</text>
+<text x="338" y="347.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Half the learning rate</text>
+<circle cx="571.1" cy="342.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="347.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.863</text>
+<text x="338" y="376.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Double the learning rate</text>
+<circle cx="601.9" cy="371.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="376.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.867</text>
+<text x="338" y="405.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="400">Bigger network, ResNet50</text>
+<circle cx="602.7" cy="400.5" r="6.5" fill="#7f8994" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="405.5" fill="#9aa4af" font-size="15" text-anchor="end" font-weight="400">0.867</text>
+<text x="338" y="434.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="600">ResNet50 starting from medical images</text>
+<circle cx="733.0" cy="429.5" r="6.5" fill="#4493f8" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="434.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="600">0.884</text>
+<text x="338" y="463.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="600">The same again, to see how much is luck</text>
+<circle cx="751.5" cy="458.5" r="6.5" fill="#4493f8" stroke="#0d1117" stroke-width="2"/>
+<text x="876" y="463.5" fill="#f0f6fc" font-size="15" text-anchor="end" font-weight="600">0.886</text>
+</svg>

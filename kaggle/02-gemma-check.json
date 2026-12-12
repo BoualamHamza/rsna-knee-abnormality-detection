@@ -1,0 +1,20 @@
+{
+  "id": "hamzabm23/phase2-gemma-extraction",
+  "title": "Phase2 Gemma Extraction",
+  "code_file": "../notebooks/02_read_reports_with_gemma.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4x2",
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [
+    "google/gemma-2/transformers/gemma-2-9b-it/2"
+  ]
+}

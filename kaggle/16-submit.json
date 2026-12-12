@@ -1,0 +1,33 @@
+{
+  "id": "hamzabm23/phase3-submit",
+  "title": "Phase3 Submit",
+  "code_file": "../notebooks/12_submit.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hamzabm23/phase3-train-radlab-01",
+    "hamzabm23/phase3-train-radlab-23",
+    "hamzabm23/phase3-train-radfolds34"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [],
+  "params": {
+    "MODEL_PATHS": [
+      "radlab_f0/model_fold0.pt",
+      "radlab_f1/model_fold1.pt",
+      "radlab_f2/model_fold2.pt",
+      "radlab_f3/model_fold3.pt",
+      "rad_r50_f4/model_fold4.pt"
+    ],
+    "DINO_PATHS": [],
+    "DINO_WEIGHT": 0.0
+  }
+}

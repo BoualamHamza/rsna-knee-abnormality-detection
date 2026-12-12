@@ -1,0 +1,11 @@
+# Data and weights stay on Kaggle
+*.csv
+*.parquet
+*.pt
+*.pth
+*.safetensors
+*.npy
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "id": "hamzabm23/phase3-cache-shard0of4",
+  "title": "Phase3 Cache Shard0of4",
+  "code_file": "../notebooks/08_prepare_scans.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": [],
+  "params": {
+    "SHARD": "0/4"
+  }
+}

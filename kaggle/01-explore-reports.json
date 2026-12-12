@@ -1,0 +1,17 @@
+{
+  "id": "hamzabm23/phase1-text-analysis",
+  "title": "Phase1 Text Analysis",
+  "code_file": "../notebooks/01_explore_reports.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": []
+}

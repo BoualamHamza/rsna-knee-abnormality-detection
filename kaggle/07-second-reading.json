@@ -1,0 +1,19 @@
+{
+  "id": "hamzabm23/phase2v2-api-label-full",
+  "title": "Phase2v2 API Label Full",
+  "code_file": "../notebooks/06_second_reading.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hamzabm23/phase2c-calibrate-pseudo-labels"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": []
+}

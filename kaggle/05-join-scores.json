@@ -1,0 +1,20 @@
+{
+  "id": "hamzabm23/phase2b-merge-pseudo-labels",
+  "title": "Phase2b Merge Pseudo Labels",
+  "code_file": "../notebooks/03_join_scores.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "kernel_sources": [
+    "hamzabm23/phase2-gemma-run-shard0of2",
+    "hamzabm23/phase2-gemma-run-shard1of2"
+  ],
+  "competition_sources": [
+    "rsna-knee-abnormality-detection"
+  ],
+  "model_sources": []
+}
